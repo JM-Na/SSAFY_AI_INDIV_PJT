@@ -105,7 +105,7 @@
                     실시간 <span class="text-electricTeal">조별리그 & 토너먼트 리포트</span>
                 </h2>
                 <p class="text-gray-300 font-light text-xs sm:text-sm leading-relaxed">
-                    역대 최초 48개국 본선 무대! A조부터 L조까지 실제 조별리그 최종 순위를 분석하고, 8강 토너먼트의 경기를 직접 예측해 보세요.
+                    역대 최초 48개국 본선 무대! A조부터 L조까지 조별리그 결과 분석과 확정된 대진을 기반으로 4강전 및 최종 결승을 직접 시뮬레이션해 보세요.
                 </p>
             </div>
 
@@ -155,7 +155,7 @@
                             </div>
                         </div>
                         <div class="mt-6 p-4 rounded-xl bg-electricTeal/5 border border-electricTeal/20 text-[11px] text-electricTeal">
-                            <strong>48개국 체제 진출 규정:</strong> 각 조 1, 2위 및 각 조 3위 팀 중 성적이 좋은 상위 8개 팀이 32강전(Round of 32)에 진출합니다.
+                            <strong>48개국 체제 진출 규정:</strong> 각 조 1, 2위 및 각 조 3위 팀 중 성적이 좋은 상위 8개 팀이 32강전(Round of 32)에 진출했습니다.
                         </div>
                     </div>
                     <div class="glass-card rounded-2xl p-6 border-l-4 border-l-neonPink flex flex-col justify-between">
@@ -185,7 +185,7 @@
                         <i class="fa-solid fa-people-group mr-1"></i> 16강전 결과
                     </button>
                     <button onclick="switchBracketStage('finals')" id="sub-tab-finals" class="px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-[0_0_15px_rgba(255,0,127,0.5)]">
-                        <i class="fa-solid fa-trophy mr-1"></i> 8강 ~ 결승 예측
+                        <i class="fa-solid fa-trophy mr-1"></i> 4강 ~ 결승 예측
                     </button>
                 </div>
 
@@ -197,8 +197,8 @@
                         <div class="flex items-center gap-3">
                             <i class="fa-solid fa-circle-dot text-neonPink animate-ping"></i>
                             <div>
-                                <h3 class="font-montserrat font-bold text-lg sm:text-xl text-white">실시간 8강 (Quarter-Finals) 및 최종 우승팀 예측</h3>
-                                <p class="text-[11px] text-gray-400 mt-1">원하는 진출팀 노드를 직접 마우스로 선택하여 최종 월드컵 위너를 직접 확정해 보세요!</p>
+                                <h3 class="font-montserrat font-bold text-lg sm:text-xl text-white">실시간 4강 (Semi-Finals) 및 최종 우승팀 예측 (7월 13일 기준)</h3>
+                                <p class="text-[11px] text-gray-400 mt-1">완성된 8강 경기 결과를 토대로, 4강 준결승전의 진출팀 노드를 클릭하여 월드컵 위너를 직접 확정해 보세요!</p>
                             </div>
                         </div>
                         <button onclick="resetBracketPrediction()" class="text-xs bg-white/5 hover:bg-white/10 text-electricTeal border border-electricTeal/30 px-3 py-1.5 rounded-lg transition">
@@ -207,8 +207,11 @@
                     </div>
 
                     <div class="min-w-[1100px] py-4 grid grid-cols-4 gap-6 items-center">
+                        <!-- 8강 고정 결과 (완료됨) -->
                         <div class="space-y-6">
-                            <div class="text-center text-xs font-bold uppercase tracking-wider text-gray-400 border-b border-white/10 pb-2">Quarter-Finals (8강)</div>
+                            <div class="text-center text-xs font-bold uppercase tracking-wider text-gray-400 border-b border-white/10 pb-2">Quarter-Finals (8강 완료)</div>
+                            
+                            <!-- QF 1 -->
                             <div class="p-3 bg-navy-light rounded-xl border border-white/10 space-y-2">
                                 <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
                                     <span>7월 9일 경기 완료</span>
@@ -227,90 +230,118 @@
                                     <span class="font-bold text-gray-400 text-xs">0</span>
                                 </div>
                             </div>
+
+                            <!-- QF 2 -->
                             <div class="p-3 bg-navy-light rounded-xl border border-white/10 space-y-2">
                                 <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
-                                    <span>7월 10일 예정</span>
-                                    <span class="text-electricTeal font-bold animate-pulse">LIVE 예측</span>
+                                    <span>7월 10일 경기 완료</span>
+                                    <span class="text-green-400 font-bold">종료</span>
                                 </div>
-                                <button onclick="selectWinner('q2', 'belgium')" id="btn-q2-belgium" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
+                                <div class="flex justify-between items-center p-1.5 bg-navy rounded-lg border border-neonPink/20">
+                                    <span class="flex items-center text-xs font-semibold text-white truncate">
+                                        <img src="https://flagcdn.com/w40/es.png" alt="ESP" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 스페인 ESP
+                                    </span>
+                                    <span class="font-bold text-neonPink text-xs">2</span>
+                                </div>
+                                <div class="flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/5 opacity-60">
                                     <span class="flex items-center text-xs font-semibold truncate">
                                         <img src="https://flagcdn.com/w40/be.png" alt="BEL" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 벨기에 BEL
                                     </span>
+                                    <span class="font-bold text-gray-400 text-xs">1</span>
+                                </div>
+                            </div>
+
+                            <!-- QF 3 -->
+                            <div class="p-3 bg-navy-light rounded-xl border border-white/10 space-y-2">
+                                <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
+                                    <span>7월 11일 경기 완료 (연장)</span>
+                                    <span class="text-green-400 font-bold">종료</span>
+                                </div>
+                                <div class="flex justify-between items-center p-1.5 bg-navy rounded-lg border border-neonPink/20">
+                                    <span class="flex items-center text-xs font-semibold text-white truncate">
+                                        <img src="https://flagcdn.com/w40/gb-eng.png" alt="ENG" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 잉글랜드 ENG
+                                    </span>
+                                    <span class="font-bold text-neonPink text-xs">2</span>
+                                </div>
+                                <div class="flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/5 opacity-60">
+                                    <span class="flex items-center text-xs font-semibold truncate">
+                                        <img src="https://flagcdn.com/w40/no.png" alt="NOR" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 노르웨이 NOR
+                                    </span>
+                                    <span class="font-bold text-gray-400 text-xs">1</span>
+                                </div>
+                            </div>
+
+                            <!-- QF 4 -->
+                            <div class="p-3 bg-navy-light rounded-xl border border-white/10 space-y-2">
+                                <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
+                                    <span>7월 11일 경기 완료 (연장)</span>
+                                    <span class="text-green-400 font-bold">종료</span>
+                                </div>
+                                <div class="flex justify-between items-center p-1.5 bg-navy rounded-lg border border-neonPink/20">
+                                    <span class="flex items-center text-xs font-semibold text-white truncate">
+                                        <img src="https://flagcdn.com/w40/ar.png" alt="ARG" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 아르헨티나 ARG
+                                    </span>
+                                    <span class="font-bold text-neonPink text-xs">3</span>
+                                </div>
+                                <div class="flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/5 opacity-60">
+                                    <span class="flex items-center text-xs font-semibold truncate">
+                                        <img src="https://flagcdn.com/w40/ch.png" alt="SUI" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 스위스 SUI
+                                    </span>
+                                    <span class="font-bold text-gray-400 text-xs">1</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4강 예측 활성화 존 -->
+                        <div class="space-y-36">
+                            <div class="text-center text-xs font-bold uppercase tracking-wider text-neonPink border-b border-neonPink/20 pb-2">Semi-Finals (4강)</div>
+                            
+                            <!-- Semi Final 1 -->
+                            <div class="p-4 bg-navy-light rounded-xl border border-neonPink/30 space-y-3">
+                                <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
+                                    <span>4강 1경기 (7월 14일 예정)</span>
+                                    <span class="text-electricTeal font-bold animate-pulse">LIVE 예측</span>
+                                </div>
+                                <button onclick="selectSemifinalWinner('sf1', 'france')" id="btn-sf1-france" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
+                                    <span class="flex items-center text-xs font-semibold truncate">
+                                        <img src="https://flagcdn.com/w40/fr.png" alt="FRA" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 프랑스 FRA
+                                    </span>
                                     <span class="text-[10px] text-gray-500 font-bold">선택</span>
                                 </button>
-                                <button onclick="selectWinner('q2', 'spain')" id="btn-q2-spain" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
+                                <button onclick="selectSemifinalWinner('sf1', 'spain')" id="btn-sf1-spain" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
                                     <span class="flex items-center text-xs font-semibold truncate">
                                         <img src="https://flagcdn.com/w40/es.png" alt="ESP" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 스페인 ESP
                                     </span>
                                     <span class="text-[10px] text-gray-500 font-bold">선택</span>
                                 </button>
                             </div>
-                            <div class="p-3 bg-navy-light rounded-xl border border-white/10 space-y-2">
+
+                            <!-- Semi Final 2 -->
+                            <div class="p-4 bg-navy-light rounded-xl border border-neonPink/30 space-y-3">
                                 <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
-                                    <span>7월 11일 예정</span>
-                                    <span class="text-gray-400">대기</span>
+                                    <span>4강 2경기 (7월 15일 예정)</span>
+                                    <span class="text-electricTeal font-bold animate-pulse">LIVE 예측</span>
                                 </div>
-                                <button onclick="selectWinner('q3', 'england')" id="btn-q3-england" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
+                                <button onclick="selectSemifinalWinner('sf2', 'england')" id="btn-sf2-england" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
                                     <span class="flex items-center text-xs font-semibold truncate">
                                         <img src="https://flagcdn.com/w40/gb-eng.png" alt="ENG" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 잉글랜드 ENG
                                     </span>
                                     <span class="text-[10px] text-gray-500 font-bold">선택</span>
                                 </button>
-                                <button onclick="selectWinner('q3', 'norway')" id="btn-q3-norway" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
-                                    <span class="flex items-center text-xs font-semibold truncate">
-                                        <img src="https://flagcdn.com/w40/no.png" alt="NOR" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 노르웨이 NOR
-                                    </span>
-                                    <span class="text-[10px] text-gray-500 font-bold">선택</span>
-                                </button>
-                            </div>
-                            <div class="p-3 bg-navy-light rounded-xl border border-white/10 space-y-2">
-                                <div class="flex justify-between items-center text-[10px] text-gray-400 mb-1">
-                                    <span>7월 11일 예정</span>
-                                    <span class="text-gray-400">대기</span>
-                                </div>
-                                <button onclick="selectWinner('q4', 'argentina')" id="btn-q4-argentina" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
+                                <button onclick="selectSemifinalWinner('sf2', 'argentina')" id="btn-sf2-argentina" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
                                     <span class="flex items-center text-xs font-semibold truncate">
                                         <img src="https://flagcdn.com/w40/ar.png" alt="ARG" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 아르헨티나 ARG
                                     </span>
                                     <span class="text-[10px] text-gray-500 font-bold">선택</span>
                                 </button>
-                                <button onclick="selectWinner('q4', 'switzerland')" id="btn-q4-switzerland" class="w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition">
-                                    <span class="flex items-center text-xs font-semibold truncate">
-                                        <img src="https://flagcdn.com/w40/ch.png" alt="SUI" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 스위스 SUI
-                                    </span>
-                                    <span class="text-[10px] text-gray-500 font-bold">선택</span>
-                                </button>
                             </div>
                         </div>
 
-                        <div class="space-y-36">
-                            <div class="text-center text-xs font-bold uppercase tracking-wider text-neonPink border-b border-neonPink/20 pb-2">Semi-Finals (4강)</div>
-                            <div class="p-4 bg-navy-light rounded-xl border border-neonPink/30 space-y-3">
-                                <div class="text-xs text-gray-400">4강 1경기 (7월 14일)</div>
-                                <div class="p-2 bg-navy rounded-lg text-xs font-bold text-white flex items-center truncate">
-                                    <img src="https://flagcdn.com/w40/fr.png" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> 프랑스 FRA (확정)
-                                </div>
-                                <div class="p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center border border-dashed border-white/10 truncate" id="sf1-slot-b">
-                                    스페인 / 벨기에 대기중
-                                </div>
-                                <button onclick="selectSemifinalWinner('sf1')" class="w-full py-1.5 bg-neonPink text-xs font-bold rounded-lg hover:opacity-90 transition">SF1 결승 진출 예측</button>
-                            </div>
-                            <div class="p-4 bg-navy-light rounded-xl border border-neonPink/30 space-y-3">
-                                <div class="text-xs text-gray-400">4강 2경기 (7월 15일)</div>
-                                <div class="p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center border border-dashed border-white/10 truncate" id="sf2-slot-a">
-                                    잉글랜드 / 노르웨이 대기중
-                                </div>
-                                <div class="p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center border border-dashed border-white/10 truncate" id="sf2-slot-b">
-                                    아르헨티나 / 스위스 대기중
-                                </div>
-                                <button onclick="selectSemifinalWinner('sf2')" class="w-full py-1.5 bg-neonPink text-xs font-bold rounded-lg hover:opacity-90 transition">SF2 결승 진출 예측</button>
-                            </div>
-                        </div>
-
+                        <!-- 결승 예측 존 -->
                         <div class="space-y-48">
                             <div class="text-center text-xs font-bold uppercase tracking-wider text-electricTeal border-b border-electricTeal/20 pb-2">Finals (결승전)</div>
                             <div class="p-4 bg-navy-light rounded-xl border-2 border-electricTeal/40 shadow-neonTeal space-y-4 text-center">
-                                <div class="text-xs text-gray-400 uppercase">결승전 대진 (7월 19일)</div>
+                                <div class="text-xs text-gray-400 uppercase">결승전 대진 (7월 19일 예정)</div>
                                 <div class="p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center justify-center truncate" id="final-team-a">
                                     4강 1경기 승자
                                 </div>
@@ -318,16 +349,17 @@
                                 <div class="p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center justify-center truncate" id="final-team-b">
                                     4강 2경기 승자
                                 </div>
-                                <button onclick="selectChampion()" class="w-full py-2 bg-gradient-to-r from-electricTeal to-teal-500 text-navy font-bold text-xs rounded-lg uppercase tracking-wider">🏆 최종 우승팀 확정</button>
+                                <button onclick="selectChampion()" class="w-full py-2 bg-gradient-to-r from-electricTeal to-teal-500 text-navy font-bold text-xs rounded-lg uppercase tracking-wider hover:opacity-90 transition">🏆 최종 우승팀 확정</button>
                             </div>
                         </div>
 
+                        <!-- 최종 위너 시각화 -->
                         <div class="flex flex-col items-center justify-center text-center p-6 bg-gradient-to-br from-neonPink/20 to-electricTeal/20 border-2 border-white/20 rounded-2xl relative overflow-hidden h-64">
                             <div class="absolute -top-10 -right-10 w-24 h-24 bg-neonPink/20 rounded-full blur-xl"></div>
                             <i class="fa-solid fa-trophy text-5xl text-yellow-400 mb-4 animate-[bounce_1.5s_infinite]"></i>
                             <span class="text-[10px] font-bold uppercase tracking-widest text-electricTeal mb-1">CHAMPION PREDICTION</span>
                             <h4 class="font-montserrat font-black text-lg text-white mb-2" id="bracket-winner">예측 진행 중...</h4>
-                            <p class="text-[10px] text-gray-400">대진 트리 노드를 선택하면 실시간으로 예측 시나리오가 갱신됩니다.</p>
+                            <p class="text-[10px] text-gray-400">4강 준결승 대진을 마우스로 선택하면 실시간으로 예측 최종 결과가 업데이트됩니다.</p>
                         </div>
                     </div>
                 </div>
@@ -357,7 +389,7 @@
         </div>
     </footer>
 
-    <!-- JS FOR SIMULATOR (Error Fix Complete) -->
+    <!-- JS FOR SIMULATOR -->
     <script>
         // GLOBALS DEFINED FIRST
         let currentGroup = 'A';
@@ -519,7 +551,6 @@
         ];
 
         const predictionState = {
-            q2: null, q3: null, q4: null,
             sf1Winner: null, sf2Winner: null, champion: null
         };
 
@@ -653,67 +684,33 @@
             });
         }
 
-        function selectWinner(matchKey, winnerTeamId) {
-            predictionState[matchKey] = winnerTeamId;
-            const isQ2 = (matchKey === 'q2');
-            const opponent = isQ2 ? (winnerTeamId === 'belgium' ? 'spain' : 'belgium') : 
-                             (matchKey === 'q3' ? (winnerTeamId === 'england' ? 'norway' : 'england') : (winnerTeamId === 'argentina' ? 'switzerland' : 'argentina'));
+        function selectSemifinalWinner(sfKey, winnerTeamId) {
+            predictionState[sfKey + 'Winner'] = winnerTeamId;
+            const isSf1 = (sfKey === 'sf1');
+            const opponent = isSf1 ? (winnerTeamId === 'france' ? 'spain' : 'france') : 
+                             (winnerTeamId === 'england' ? 'argentina' : 'england');
 
-            document.getElementById(`btn-${matchKey}-${winnerTeamId}`).className = "w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-electricTeal text-electricTeal bg-electricTeal/10 transition";
-            document.getElementById(`btn-${matchKey}-${opponent}`).className = "w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 opacity-50";
+            document.getElementById(`btn-${sfKey}-${winnerTeamId}`).className = "w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-electricTeal text-electricTeal bg-electricTeal/10 transition";
+            document.getElementById(`btn-${sfKey}-${opponent}`).className = "w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 opacity-50";
 
             const winnerObj = teamDetails[winnerTeamId];
             const htmlString = `<img src="https://flagcdn.com/w40/${winnerObj.flagCode}.png" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> ${winnerObj.name} ${winnerObj.code}`;
 
-            if (isQ2) {
-                const sf1Slot = document.getElementById('sf1-slot-b');
-                sf1Slot.className = "p-2 bg-navy rounded-lg text-xs font-bold text-white flex items-center border border-neonPink/20";
-                sf1Slot.innerHTML = htmlString;
-            } else {
-                if (matchKey === 'q3') {
-                    const sf2SlotA = document.getElementById('sf2-slot-a');
-                    sf2SlotA.className = "p-2 bg-navy rounded-lg text-xs font-bold text-white flex items-center border border-neonPink/20";
-                    sf2SlotA.innerHTML = htmlString;
-                } else if (matchKey === 'q4') {
-                    const sf2SlotB = document.getElementById('sf2-slot-b');
-                    sf2SlotB.className = "p-2 bg-navy rounded-lg text-xs font-bold text-white flex items-center border border-neonPink/20";
-                    sf2SlotB.innerHTML = htmlString;
-                }
-            }
-            showToast("8강 예측 반영", `${winnerObj.name} 4강 진출!`);
-        }
-
-        function selectSemifinalWinner(sfKey) {
-            if (sfKey === 'sf1') {
-                if (!predictionState.q2) {
-                    showToast("대기 중", "8강 경기의 승자를 선택해 주십시오.", false);
-                    return;
-                }
-                const nextWinner = (predictionState.sf1Winner === 'france') ? predictionState.q2 : 'france';
-                predictionState.sf1Winner = nextWinner;
+            if (isSf1) {
                 const finalA = document.getElementById('final-team-a');
                 finalA.className = "p-2 bg-navy rounded-lg text-xs font-bold text-white flex items-center justify-center border border-neonPink/30";
-                const winnerObj = teamDetails[nextWinner];
-                finalA.innerHTML = `<img src="https://flagcdn.com/w40/${winnerObj.flagCode}.png" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> ${winnerObj.name} ${winnerObj.code}`;
-                showToast("결승 진출", `${winnerObj.name} 결승 진출!`);
+                finalA.innerHTML = htmlString;
             } else {
-                if (!predictionState.q3 || !predictionState.q4) {
-                    showToast("대기 중", "8강 경기의 승자를 선택해 주십시오.", false);
-                    return;
-                }
-                const nextWinner = (predictionState.sf2Winner === predictionState.q3) ? predictionState.q4 : predictionState.q3;
-                predictionState.sf2Winner = nextWinner;
                 const finalB = document.getElementById('final-team-b');
                 finalB.className = "p-2 bg-navy rounded-lg text-xs font-bold text-white flex items-center justify-center border border-neonPink/30";
-                const winnerObj = teamDetails[nextWinner];
-                finalB.innerHTML = `<img src="https://flagcdn.com/w40/${winnerObj.flagCode}.png" class="inline-block w-5 h-3.5 object-cover rounded-sm mr-1.5 shadow-sm vertical-middle"> ${winnerObj.name} ${winnerObj.code}`;
-                showToast("결승 진출", `${winnerObj.name} 결승 진출!`);
+                finalB.innerHTML = htmlString;
             }
+            showToast("4강 예측 반영", `${winnerObj.name} 결승 진출!`);
         }
 
         function selectChampion() {
             if (!predictionState.sf1Winner || !predictionState.sf2Winner) {
-                showToast("완료 대기", "결승 진출 국가를 결정해 주십시오.");
+                showToast("완료 대기", "결승 진출 국가들을 모두 결정해 주십시오.");
                 return;
             }
             const nextChamp = (predictionState.champion === predictionState.sf1Winner) ? predictionState.sf2Winner : predictionState.sf1Winner;
@@ -724,28 +721,20 @@
         }
 
         function resetBracketPrediction() {
-            predictionState.q2 = null; predictionState.q3 = null; predictionState.q4 = null;
             predictionState.sf1Winner = null; predictionState.sf2Winner = null; predictionState.champion = null;
 
-            const matchKeys = ['q2', 'q3', 'q4'];
-            matchKeys.forEach(mk => {
-                const buttons = document.querySelectorAll(`[id^="btn-${mk}-"]`);
+            const sfKeys = ['sf1', 'sf2'];
+            sfKeys.forEach(sfk => {
+                const buttons = document.querySelectorAll(`[id^="btn-${sfk}-"]`);
                 buttons.forEach(btn => {
                     btn.className = "w-full text-left flex justify-between items-center p-1.5 bg-navy rounded-lg border border-white/10 hover:border-electricTeal transition";
                 });
             });
 
-            document.getElementById('sf1-slot-b').innerText = '스페인 / 벨기에 대기중';
-            document.getElementById('sf1-slot-b').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center border border-dashed border-white/10";
-            document.getElementById('sf2-slot-a').innerText = '잉글랜드 / 노르웨이 대기중';
-            document.getElementById('sf2-slot-a').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center border border-dashed border-white/10";
-            document.getElementById('sf2-slot-b').innerText = '아르헨티나 / 스위스 대기중';
-            document.getElementById('sf2-slot-b').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center border border-dashed border-white/10";
-
             document.getElementById('final-team-a').innerText = '4강 1경기 승자';
-            document.getElementById('final-team-a').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400";
+            document.getElementById('final-team-a').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center justify-center";
             document.getElementById('final-team-b').innerText = '4강 2경기 승자';
-            document.getElementById('final-team-b').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400";
+            document.getElementById('final-team-b').className = "p-2 bg-navy rounded-lg text-xs font-bold text-gray-400 flex items-center justify-center";
             document.getElementById('bracket-winner').innerText = '예측 진행 중...';
             showToast("대진 초기화", "시뮬레이터가 성공적으로 리셋되었습니다.");
         }
