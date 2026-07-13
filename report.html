@@ -41,20 +41,11 @@
             color: #F3F4F6;
             overflow-x: hidden;
         }
-        .font-title {
-            font-family: 'Montserrat', 'Noto Sans KR', sans-serif;
-        }
         .glass-card {
             background: rgba(20, 30, 61, 0.6);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .glass-nav {
-            background: rgba(10, 17, 40, 0.85);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
         .ambient-glow-pink {
             background: radial-gradient(circle, rgba(255, 0, 127, 0.15) 0%, rgba(0,0,0,0) 70%);
@@ -73,16 +64,16 @@
     <div class="fixed top-0 left-1/4 w-[500px] h-[500px] ambient-glow-pink -z-10 pointer-events-none"></div>
     <div class="fixed bottom-1/4 right-1/4 w-[600px] h-[600px] ambient-glow-teal -z-10 pointer-events-none"></div>
 
-    <!-- Navigation Bar Component -->
-    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <!-- Navigation Bar Component (Tailwind Utility Only Version) -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#0A1128]/85 backdrop-blur-[20px] border-b border-white/5 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between py-4 md:h-20 gap-4 md:gap-0">
                 <!-- Logo & Brand Name -->
                 <a href="index.html" class="flex items-center space-x-3">
-                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-neonPink">
-                        <span class="font-title font-black text-navy text-xl">26</span>
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-[0_0_15px_rgba(255,0,127,0.5)]">
+                        <span class="font-montserrat font-black text-navy text-xl">26</span>
                     </div>
-                    <span class="font-title font-extrabold tracking-wider text-lg">
+                    <span class="font-montserrat font-extrabold tracking-wider text-lg">
                         FIFA <span class="text-neonPink">WORLD CUP</span> 26
                     </span>
                 </a>
@@ -96,7 +87,8 @@
                 </div>
 
                 <div class="hidden lg:block">
-                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-title font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-neonTeal hover:text-navy transition-all duration-300">
+                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-montserrat font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-[0_0_15px_rgba(0,255,204,0.5)] hover:text-navy transition-all duration-300">
+                        <span class="absolute inset-0 w-full h-full bg-electricTeal transition-all duration-300 transform scale-x-0 group-hover:scale-x-100 origin-left -z-10"></span>
                         알림 신청
                     </a>
                 </div>
@@ -108,8 +100,8 @@
     <main class="flex-grow pt-32 md:pt-28 pb-12">
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-10">
-                <span class="text-neonPink uppercase font-title font-bold tracking-widest text-xs sm:text-sm block mb-3">// LIVE 2026 WORLD CUP HUB</span>
-                <h2 class="font-title font-black text-2xl sm:text-4xl tracking-tight text-white mb-6">
+                <span class="text-neonPink uppercase font-montserrat font-bold tracking-widest text-xs sm:text-sm block mb-3">// LIVE 2026 WORLD CUP HUB</span>
+                <h2 class="font-montserrat font-black text-2xl sm:text-4xl tracking-tight text-white mb-6">
                     실시간 <span class="text-electricTeal">조별리그 & 토너먼트 리포트</span>
                 </h2>
                 <p class="text-gray-300 font-light text-xs sm:text-sm leading-relaxed">
@@ -120,10 +112,10 @@
             <!-- Inner Hub Tabs -->
             <div class="flex justify-center mb-10">
                 <div class="inline-flex p-1 rounded-full bg-navy border border-white/10 backdrop-blur-sm">
-                    <button id="tab-groups-btn" class="px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-title font-bold text-xs tracking-wider uppercase transition-all duration-300 bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-neonPink">
+                    <button id="tab-groups-btn" class="px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-montserrat font-bold text-xs tracking-wider uppercase transition-all duration-300 bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-[0_0_15px_rgba(255,0,127,0.5)]">
                         <i class="fa-solid fa-table-list mr-2"></i>공식 12개조 현황
                     </button>
-                    <button id="tab-bracket-btn" class="px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-title font-bold text-xs tracking-wider uppercase transition-all duration-300 text-gray-400 hover:text-white">
+                    <button id="tab-bracket-btn" class="px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-montserrat font-bold text-xs tracking-wider uppercase transition-all duration-300 text-gray-400 hover:text-white">
                         <i class="fa-solid fa-sitemap mr-2"></i>실시간 토너먼트 로드맵
                     </button>
                 </div>
@@ -138,7 +130,7 @@
                     <div class="glass-card rounded-2xl p-6 lg:col-span-2 flex flex-col justify-between">
                         <div>
                             <div class="flex justify-between items-center mb-6 border-b border-white/10 pb-4">
-                                <h3 class="font-title font-bold text-lg sm:text-xl text-white flex items-center">
+                                <h3 class="font-montserrat font-bold text-lg sm:text-xl text-white flex items-center">
                                     <span class="w-3 h-3 rounded-full bg-electricTeal mr-3 animate-ping"></span>
                                     <span id="current-group-title">GROUP A</span> <span class="text-[10px] sm:text-xs ml-3 text-gray-400">조별리그 최종순위</span>
                                 </h3>
@@ -168,7 +160,7 @@
                     </div>
                     <div class="glass-card rounded-2xl p-6 border-l-4 border-l-neonPink flex flex-col justify-between">
                         <div>
-                            <h4 class="font-title font-bold text-base text-white mb-4 flex items-center">
+                            <h4 class="font-montserrat font-bold text-base text-white mb-4 flex items-center">
                                 <i class="fa-solid fa-gamepad text-neonPink mr-2"></i> 매치 데이터 가상 갱신
                             </h4>
                             <p class="text-[11px] text-gray-400 mb-6">조별 1위와 2위 매치 스코어를 수정하여 가상 승점을 시뮬레이션해 보세요.</p>
@@ -176,7 +168,7 @@
                                 <!-- Dynamic JS Population -->
                             </div>
                         </div>
-                        <button onclick="simulateAllMatches()" class="w-full mt-6 py-3.5 bg-gradient-to-r from-neonPink to-pink-600 rounded-xl font-title font-bold text-xs tracking-wider uppercase hover:shadow-neonPink hover:scale-[1.02] transition duration-300">
+                        <button onclick="simulateAllMatches()" class="w-full mt-6 py-3.5 bg-gradient-to-r from-neonPink to-pink-600 rounded-xl font-montserrat font-bold text-xs tracking-wider uppercase hover:shadow-[0_0_15px_rgba(255,0,127,0.5)] hover:scale-[1.02] transition duration-300">
                             <i class="fa-solid fa-wand-magic-sparkles mr-2"></i> 무작위 자동 시뮬레이션
                         </button>
                     </div>
@@ -192,7 +184,7 @@
                     <button onclick="switchBracketStage('r16')" id="sub-tab-r16" class="px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-white/5 border border-white/10 text-gray-300 hover:text-white">
                         <i class="fa-solid fa-people-group mr-1"></i> 16강전 결과
                     </button>
-                    <button onclick="switchBracketStage('finals')" id="sub-tab-finals" class="px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-neonPink">
+                    <button onclick="switchBracketStage('finals')" id="sub-tab-finals" class="px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-[0_0_15px_rgba(255,0,127,0.5)]">
                         <i class="fa-solid fa-trophy mr-1"></i> 8강 ~ 결승 예측
                     </button>
                 </div>
@@ -205,7 +197,7 @@
                         <div class="flex items-center gap-3">
                             <i class="fa-solid fa-circle-dot text-neonPink animate-ping"></i>
                             <div>
-                                <h3 class="font-title font-bold text-lg sm:text-xl text-white">실시간 8강 (Quarter-Finals) 및 최종 우승팀 예측</h3>
+                                <h3 class="font-montserrat font-bold text-lg sm:text-xl text-white">실시간 8강 (Quarter-Finals) 및 최종 우승팀 예측</h3>
                                 <p class="text-[11px] text-gray-400 mt-1">원하는 진출팀 노드를 직접 마우스로 선택하여 최종 월드컵 위너를 직접 확정해 보세요!</p>
                             </div>
                         </div>
@@ -334,7 +326,7 @@
                             <div class="absolute -top-10 -right-10 w-24 h-24 bg-neonPink/20 rounded-full blur-xl"></div>
                             <i class="fa-solid fa-trophy text-5xl text-yellow-400 mb-4 animate-[bounce_1.5s_infinite]"></i>
                             <span class="text-[10px] font-bold uppercase tracking-widest text-electricTeal mb-1">CHAMPION PREDICTION</span>
-                            <h4 class="font-title font-black text-lg text-white mb-2" id="bracket-winner">예측 진행 중...</h4>
+                            <h4 class="font-montserrat font-black text-lg text-white mb-2" id="bracket-winner">예측 진행 중...</h4>
                             <p class="text-[10px] text-gray-400">대진 트리 노드를 선택하면 실시간으로 예측 시나리오가 갱신됩니다.</p>
                         </div>
                     </div>
@@ -400,7 +392,7 @@
             "이란": { flagCode: "ir", name: "이란", code: "IRN" },
             "뉴질랜드": { flagCode: "nz", name: "뉴질랜드", code: "NZL" },
             "스페인": { flagCode: "es", name: "스페인", code: "ESP" },
-            "카보베르데": { flagCode: "cv", name: "카보베르데", code: "CPV" },
+            "카보베르ده": { flagCode: "cv", name: "카보베르ده", code: "CPV" },
             "우루과이": { flagCode: "uy", name: "우루과이", code: "URU" },
             "사우디아라비아": { flagCode: "sa", name: "사우디아라비아", code: "KSA" },
             "프랑스": { flagCode: "fr", name: "프랑스", code: "FRA" },
@@ -466,7 +458,7 @@
             ],
             'H': [
                 { name: '스페인', code: 'ESP', played: 3, won: 2, drawn: 1, lost: 0, pts: 7 },
-                { name: '카보베르데', code: 'CPV', played: 3, won: 0, drawn: 3, lost: 0, pts: 3 },
+                { name: '카보베르ده', code: 'CPV', played: 3, won: 0, drawn: 3, lost: 0, pts: 3 },
                 { name: '우루과이', code: 'URU', played: 3, won: 0, drawn: 2, lost: 1, pts: 2 },
                 { name: '사우디아라비아', code: 'KSA', played: 3, won: 0, drawn: 2, lost: 1, pts: 2 }
             ],
@@ -511,7 +503,7 @@
             { id: 12, date: "7월 2일", venue: "토론토", teamA: "포르투갈", scoreA: 2, teamB: "크로아티아", scoreB: 1, winner: "A" },
             { id: 13, date: "7월 3일", venue: "밴쿠버", teamA: "스위스", scoreA: 2, teamB: "알제리", scoreB: 0, winner: "A" },
             { id: 14, date: "7월 3일", venue: "달라스", teamA: "호주", scoreA: 1, teamB: "이집트", scoreB: 1, detail: "승부차기 2-4", winner: "B" },
-            { id: 15, date: "7월 3일", venue: "마이애미", teamA: "아르헨티나", scoreA: 3, teamB: "카보베르데", scoreB: 2, detail: "연장전", winner: "A" },
+            { id: 15, date: "7월 3일", venue: "마이애미", teamA: "아르헨티나", scoreA: 3, teamB: "카보베르ده", scoreB: 2, detail: "연장전", winner: "A" },
             { id: 16, date: "7월 4일", venue: "캔자스", teamA: "콜롬비아", scoreA: 1, teamB: "가나", scoreB: 0, winner: "A" }
         ];
 
@@ -570,13 +562,13 @@
             const brkContent = document.getElementById('tab-bracket-content');
 
             if (activeTab === 'groups') {
-                grpBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-title font-bold text-xs tracking-wider uppercase transition-all duration-300 bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-neonPink";
-                brkBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-title font-bold text-xs tracking-wider uppercase transition-all duration-300 text-gray-400 hover:text-white";
+                grpBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-montserrat font-bold text-xs tracking-wider uppercase transition-all duration-300 bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-[0_0_15px_rgba(255,0,127,0.5)]";
+                brkBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-montserrat font-bold text-xs tracking-wider uppercase transition-all duration-300 text-gray-400 hover:text-white";
                 grpContent.classList.remove('hidden');
                 brkContent.classList.add('hidden');
             } else {
-                brkBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-title font-bold text-xs tracking-wider uppercase transition-all duration-300 bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-neonPink";
-                grpBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-title font-bold text-xs tracking-wider uppercase transition-all duration-300 text-gray-400 hover:text-white";
+                brkBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-montserrat font-bold text-xs tracking-wider uppercase transition-all duration-300 bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-[0_0_15px_rgba(255,0,127,0.5)]";
+                grpBtn.className = "px-5 py-2 sm:px-6 sm:py-2.5 rounded-full font-montserrat font-bold text-xs tracking-wider uppercase transition-all duration-300 text-gray-400 hover:text-white";
                 brkContent.classList.remove('hidden');
                 grpContent.classList.add('hidden');
             }
@@ -589,7 +581,7 @@
                 finals: { btn: 'sub-tab-finals', view: 'bracket-stage-finals' }
             };
             const defaultClass = "px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-white/5 border border-white/10 text-gray-300 hover:text-white";
-            const activeClass = "px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-neonPink";
+            const activeClass = "px-5 py-2 rounded-xl text-xs font-bold tracking-wider uppercase transition bg-gradient-to-r from-neonPink to-pink-600 text-white shadow-[0_0_15px_rgba(255,0,127,0.5)]";
 
             Object.keys(tabs).forEach(k => {
                 const btn = document.getElementById(tabs[k].btn);
@@ -763,7 +755,7 @@
             container.innerHTML = '';
             Object.keys(groupsData).forEach(g => {
                 const btn = document.createElement('button');
-                btn.className = `py-2 font-title font-bold text-xs rounded-lg transition-all duration-200 border border-white/5 ${currentGroup === g ? 'bg-electricTeal text-navy shadow-neonTeal' : 'bg-navy-light text-gray-400 hover:text-white'}`;
+                btn.className = `py-2 font-montserrat font-bold text-xs rounded-lg transition-all duration-200 border border-white/5 ${currentGroup === g ? 'bg-electricTeal text-navy shadow-[0_0_15px_rgba(0,255,204,0.5)]' : 'bg-navy-light text-gray-400 hover:text-white'}`;
                 btn.innerText = `${g}조`;
                 btn.onclick = () => {
                     currentGroup = g;

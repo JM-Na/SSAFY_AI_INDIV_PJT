@@ -50,12 +50,6 @@
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
-        .glass-nav {
-            background: rgba(10, 17, 40, 0.85);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-        }
         .ambient-glow-pink {
             background: radial-gradient(circle, rgba(255, 0, 127, 0.15) 0%, rgba(0,0,0,0) 70%);
         }
@@ -73,16 +67,16 @@
     <div class="fixed top-0 left-1/4 w-[500px] h-[500px] ambient-glow-pink -z-10 pointer-events-none"></div>
     <div class="fixed bottom-1/4 right-1/4 w-[600px] h-[600px] ambient-glow-teal -z-10 pointer-events-none"></div>
 
-    <!-- Navigation Bar Component -->
-    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <!-- Navigation Bar Component (Tailwind Utility Only Version) -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#0A1128]/85 backdrop-blur-[20px] border-b border-white/5 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between py-4 md:h-20 gap-4 md:gap-0">
                 <!-- Logo & Brand Name -->
                 <a href="index.html" class="flex items-center space-x-3">
-                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-neonPink">
-                        <span class="font-title font-black text-navy text-xl">26</span>
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-[0_0_15px_rgba(255,0,127,0.5)]">
+                        <span class="font-montserrat font-black text-navy text-xl">26</span>
                     </div>
-                    <span class="font-title font-extrabold tracking-wider text-lg">
+                    <span class="font-montserrat font-extrabold tracking-wider text-lg">
                         FIFA <span class="text-neonPink">WORLD CUP</span> 26
                     </span>
                 </a>
@@ -96,7 +90,8 @@
                 </div>
 
                 <div class="hidden lg:block">
-                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-title font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-neonTeal hover:text-navy transition-all duration-300">
+                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-montserrat font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-[0_0_15px_rgba(0,255,204,0.5)] hover:text-navy transition-all duration-300">
+                        <span class="absolute inset-0 w-full h-full bg-electricTeal transition-all duration-300 transform scale-x-0 group-hover:scale-x-100 origin-left -z-10"></span>
                         알림 신청
                     </a>
                 </div>
@@ -208,7 +203,7 @@
             "이란": { flagCode: "ir", name: "이란", code: "IRN" },
             "뉴질랜드": { flagCode: "nz", name: "뉴질랜드", code: "NZL" },
             "스페인": { flagCode: "es", name: "스페인", code: "ESP" },
-            "카보베르데": { flagCode: "cv", name: "카보베르데", code: "CPV" },
+            "카보베르ده": { flagCode: "cv", name: "카보베르ده", code: "CPV" },
             "우루과이": { flagCode: "uy", name: "우루과이", code: "URU" },
             "사우디아라비아": { flagCode: "sa", name: "사우디아라비아", code: "KSA" },
             "프랑스": { flagCode: "fr", name: "프랑스", code: "FRA" },
@@ -259,7 +254,7 @@
             "이란": "همراه شو عزیز! زنده باد یوزهای ایرانی! 🇮🇷",
             "뉴질랜드": "Go All Whites! Show the kiwi power to the world! 🇳🇿",
             "스페인": "¡Vamos España! ¡A por ellos con furia roja! 🇪🇸",
-            "카보베르데": "Força Tubarões Azuis! Cabo Verde no coração! 🇨🇻",
+            "카보베르ده": "Força Tubarões Azuis! Cabo Verde no coração! 🇨🇻",
             "우루과이": "¡Uruguay nomá! ¡Garra charrúa pura en la cancha! 🇺🇾",
             "사우디아라비아": "معاك يا الأخضر! همتكم يا أبطال الوطن! 🇸🇦",
             "프랑스": "Allez Les Bleus! Tous ensemble pour la victoire suprême! 🇫🇷",

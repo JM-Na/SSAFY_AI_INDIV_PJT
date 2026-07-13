@@ -41,30 +41,17 @@
             color: #F3F4F6;
             overflow-x: hidden;
         }
-        .font-title {
-            font-family: 'Montserrat', 'Noto Sans KR', sans-serif;
-        }
         .glass-card {
             background: rgba(20, 30, 61, 0.6);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
-        .glass-nav {
-            background: rgba(10, 17, 40, 0.85);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-        }
         .ambient-glow-pink {
             background: radial-gradient(circle, rgba(255, 0, 127, 0.15) 0%, rgba(0,0,0,0) 70%);
         }
         .ambient-glow-teal {
             background: radial-gradient(circle, rgba(0, 255, 204, 0.12) 0%, rgba(0,0,0,0) 70%);
-        }
-        .glow-pink-hover:hover {
-            box-shadow: 0 0 25px rgba(255, 0, 127, 0.7);
-            border-color: #FF007F;
         }
     </style>
 </head>
@@ -74,16 +61,16 @@
     <div class="fixed top-0 left-1/4 w-[500px] h-[500px] ambient-glow-pink -z-10 pointer-events-none"></div>
     <div class="fixed bottom-1/4 right-1/4 w-[600px] h-[600px] ambient-glow-teal -z-10 pointer-events-none"></div>
 
-    <!-- Navigation Bar Component -->
-    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <!-- Navigation Bar Component (Tailwind Utility Only Version) -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#0A1128]/85 backdrop-blur-[20px] border-b border-white/5 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row items-center justify-between py-4 md:h-20 gap-4 md:gap-0">
                 <!-- Logo & Brand Name -->
                 <a href="index.html" class="flex items-center space-x-3">
-                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-neonPink">
-                        <span class="font-title font-black text-navy text-xl">26</span>
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-[0_0_15px_rgba(255,0,127,0.5)]">
+                        <span class="font-montserrat font-black text-navy text-xl">26</span>
                     </div>
-                    <span class="font-title font-extrabold tracking-wider text-lg">
+                    <span class="font-montserrat font-extrabold tracking-wider text-lg">
                         FIFA <span class="text-neonPink">WORLD CUP</span> 26
                     </span>
                 </a>
@@ -97,7 +84,8 @@
                 </div>
 
                 <div class="hidden lg:block">
-                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-title font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-neonTeal hover:text-navy transition-all duration-300">
+                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-montserrat font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-[0_0_15px_rgba(0,255,204,0.5)] hover:text-navy transition-all duration-300">
+                        <span class="absolute inset-0 w-full h-full bg-electricTeal transition-all duration-300 transform scale-x-0 group-hover:scale-x-100 origin-left -z-10"></span>
                         알림 신청
                     </a>
                 </div>
@@ -109,8 +97,8 @@
     <main class="flex-grow pt-32 md:pt-28 pb-12">
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto mb-10">
-                <span class="text-electricTeal uppercase font-title font-bold tracking-widest text-xs sm:text-sm block mb-3">// 삼국삼색(3國3色) 문화 탐험</span>
-                <h2 class="font-title font-black text-2xl sm:text-4xl tracking-tight text-white mb-6">
+                <span class="text-electricTeal uppercase font-montserrat font-bold tracking-widest text-xs sm:text-sm block mb-3">// 삼국삼색(3國3色) 문화 탐험</span>
+                <h2 class="font-montserrat font-black text-2xl sm:text-4xl tracking-tight text-white mb-6">
                     16개 <span class="text-neonPink">개최 도시 & 스타디움</span> 탐색
                 </h2>
                 <p class="text-gray-300 font-light text-xs sm:text-sm leading-relaxed">
@@ -120,13 +108,13 @@
 
             <!-- Country Selection Tabs -->
             <div class="grid grid-cols-3 gap-4 max-w-lg mx-auto mb-12">
-                <button onclick="filterCountry('usa', this)" class="country-tab px-4 py-3 rounded-xl border border-white/10 bg-gradient-to-r from-neonPink to-pink-600 text-white font-title font-bold text-sm tracking-wider uppercase shadow-neonPink transition">
+                <button onclick="filterCountry('usa', this)" class="country-tab px-4 py-3 rounded-xl border border-white/10 bg-gradient-to-r from-neonPink to-pink-600 text-white font-montserrat font-bold text-sm tracking-wider uppercase shadow-[0_0_15px_rgba(255,0,127,0.5)] transition">
                      🇺🇸 미국
                 </button>
-                <button onclick="filterCountry('canada', this)" class="country-tab px-4 py-3 rounded-xl border border-white/10 bg-navy hover:bg-white/5 text-gray-300 font-title font-bold text-sm tracking-wider uppercase transition">
+                <button onclick="filterCountry('canada', this)" class="country-tab px-4 py-3 rounded-xl border border-white/10 bg-navy hover:bg-white/5 text-gray-300 font-montserrat font-bold text-sm tracking-wider uppercase transition">
                      🇨🇦 캐나다
                 </button>
-                <button onclick="filterCountry('mexico', this)" class="country-tab px-4 py-3 rounded-xl border border-white/10 bg-navy hover:bg-white/5 text-gray-300 font-title font-bold text-sm tracking-wider uppercase transition">
+                <button onclick="filterCountry('mexico', this)" class="country-tab px-4 py-3 rounded-xl border border-white/10 bg-navy hover:bg-white/5 text-gray-300 font-montserrat font-bold text-sm tracking-wider uppercase transition">
                      🇲🇽 멕시코
                 </button>
             </div>
@@ -139,8 +127,8 @@
             <!-- Green Carbon Calculator Segment -->
             <div class="glass-card rounded-2xl p-6 md:p-8 border-t-4 border-t-electricTeal max-w-4xl mx-auto">
                 <div class="mb-6 pb-4 border-b border-white/10">
-                    <span class="text-xs uppercase font-bold text-electricTeal tracking-widest block font-title">// GREEN WORLD CUP</span>
-                    <h3 class="font-title font-extrabold text-xl sm:text-2xl text-white">친환경 그린 저탄소 계산기</h3>
+                    <span class="text-xs uppercase font-bold text-electricTeal tracking-widest block font-montserrat">// GREEN WORLD CUP</span>
+                    <h3 class="font-montserrat font-extrabold text-xl sm:text-2xl text-white">친환경 그린 저탄소 계산기</h3>
                 </div>
 
                 <p class="text-xs sm:text-sm text-gray-300 mb-6 font-light leading-relaxed">
@@ -171,7 +159,7 @@
                         </select>
                     </div>
 
-                    <button onclick="calculateCarbon()" class="w-full py-3 bg-gradient-to-r from-electricTeal to-teal-600 rounded-xl font-title font-bold text-xs tracking-wider uppercase text-navy shadow-neonTeal hover:scale-[1.01] transition duration-300">
+                    <button onclick="calculateCarbon()" class="w-full py-3 bg-gradient-to-r from-electricTeal to-teal-600 rounded-xl font-montserrat font-bold text-xs tracking-wider uppercase text-navy shadow-[0_0_15px_rgba(0,255,204,0.5)] hover:scale-[1.01] transition duration-300">
                         실시간 탄소량 측정 <i class="fa-solid fa-leaf ml-1"></i>
                     </button>
                 </div>
@@ -180,7 +168,7 @@
                 <div id="carbon-result-box" class="hidden p-4 rounded-xl bg-navy/60 border border-electricTeal/30 text-xs sm:text-sm">
                     <div class="flex items-center justify-between mb-2">
                         <span class="font-semibold text-white">예상 탄소 배출량:</span>
-                        <span class="font-title font-extrabold text-neonPink text-base sm:text-lg" id="carbon-co2-val">0.0 kg CO₂</span>
+                        <span class="font-montserrat font-extrabold text-neonPink text-base sm:text-lg" id="carbon-co2-val">0.0 kg CO₂</span>
                     </div>
                     <p class="text-[11px] text-gray-400 leading-relaxed mb-3" id="carbon-text-summary"></p>
                     <span class="inline-flex items-center text-[10px] font-semibold text-electricTeal uppercase tracking-wider">
@@ -285,9 +273,9 @@
         function filterCountry(country, btnEl) {
             const tabs = document.querySelectorAll('.country-tab');
             tabs.forEach(t => {
-                t.className = "country-tab px-4 py-3 rounded-xl border border-white/10 bg-navy hover:bg-white/5 text-gray-300 font-title font-bold text-sm tracking-wider uppercase transition";
+                t.className = "country-tab px-4 py-3 rounded-xl border border-white/10 bg-navy hover:bg-white/5 text-gray-300 font-montserrat font-bold text-sm tracking-wider uppercase transition";
             });
-            btnEl.className = "country-tab px-4 py-3 rounded-xl border border-white/10 bg-gradient-to-r from-neonPink to-pink-600 text-white font-title font-bold text-sm tracking-wider uppercase shadow-neonPink transition";
+            btnEl.className = "country-tab px-4 py-3 rounded-xl border border-white/10 bg-gradient-to-r from-neonPink to-pink-600 text-white font-montserrat font-bold text-sm tracking-wider uppercase shadow-[0_0_15px_rgba(255,0,127,0.5)] transition";
             renderHostCities(country);
         }
 
@@ -298,7 +286,7 @@
 
             filtered.forEach(city => {
                 const div = document.createElement('div');
-                div.className = "glass-card rounded-2xl overflow-hidden shadow-lg border border-white/10 glow-pink-hover group transition-all duration-300";
+                div.className = "glass-card rounded-2xl overflow-hidden shadow-lg border border-white/10 hover:shadow-[0_0_25px_rgba(255,0,127,0.7)] hover:border-neonPink group transition-all duration-300";
                 div.innerHTML = `
                     <div class="relative h-48 overflow-hidden bg-navy-dark">
                         <img src="${city.image}" alt="${city.name}" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0A1128/00FFCC?text=Host+City'">
