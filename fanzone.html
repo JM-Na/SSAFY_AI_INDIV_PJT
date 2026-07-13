@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>글로벌 팬 존 - 2026 북중미 월드컵</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat & Noto Sans KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0A1128',
+                            light: '#141E3D',
+                            dark: '#050814'
+                        },
+                        neonPink: '#FF007F',
+                        electricTeal: '#00FFCC',
+                    },
+                    fontFamily: {
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        pretendard: ['Noto Sans KR', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #0A1128;
+            color: #F3F4F6;
+            overflow-x: hidden;
+        }
+        .font-title {
+            font-family: 'Montserrat', 'Noto Sans KR', sans-serif;
+        }
+        .glass-card {
+            background: rgba(20, 30, 61, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-nav {
+            background: rgba(10, 17, 40, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .ambient-glow-pink {
+            background: radial-gradient(circle, rgba(255, 0, 127, 0.15) 0%, rgba(0,0,0,0) 70%);
+        }
+        .ambient-glow-teal {
+            background: radial-gradient(circle, rgba(0, 255, 204, 0.12) 0%, rgba(0,0,0,0) 70%);
+        }
+        .vertical-middle {
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-neonPink selection:text-white min-h-screen flex flex-col justify-between">
+
+    <!-- Ambient background light glows -->
+    <div class="fixed top-0 left-1/4 w-[500px] h-[500px] ambient-glow-pink -z-10 pointer-events-none"></div>
+    <div class="fixed bottom-1/4 right-1/4 w-[600px] h-[600px] ambient-glow-teal -z-10 pointer-events-none"></div>
+
+    <!-- Navigation Bar Component -->
+    <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between py-4 md:h-20 gap-4 md:gap-0">
+                <!-- Logo & Brand Name -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-neonPink to-electricTeal p-0.5 flex items-center justify-center shadow-neonPink">
+                        <span class="font-title font-black text-navy text-xl">26</span>
+                    </div>
+                    <span class="font-title font-extrabold tracking-wider text-lg">
+                        FIFA <span class="text-neonPink">WORLD CUP</span> 26
+                    </span>
+                </a>
+
+                <!-- Horizontal Menus (No Hamburger) -->
+                <div class="flex items-center overflow-x-auto max-w-full no-scrollbar pb-1 md:pb-0 space-x-2 sm:space-x-4 md:space-x-6 text-[11px] sm:text-xs font-bold tracking-wider uppercase">
+                    <a href="index.html" class="py-2 px-3 border-b-2 border-transparent text-gray-400 hover:text-neonPink transition-all duration-200 whitespace-nowrap">메인 홈</a>
+                    <a href="report.html" class="py-2 px-3 border-b-2 border-transparent text-gray-400 hover:text-neonPink transition-all duration-200 whitespace-nowrap">조별리그 & 토너먼트</a>
+                    <a href="explore.html" class="py-2 px-3 border-b-2 border-transparent text-gray-400 hover:text-neonPink transition-all duration-200 whitespace-nowrap">개최도시 & 저탄소 계산기</a>
+                    <a href="fanzone.html" class="py-2 px-3 border-b-2 text-neonPink border-neonPink transition-all duration-200 whitespace-nowrap">글로벌 팬 존</a>
+                </div>
+
+                <div class="hidden lg:block">
+                    <a href="index.html#newsletter-section" class="relative group overflow-hidden px-5 py-2 rounded-full font-title font-bold text-xs uppercase tracking-widest border border-electricTeal text-electricTeal shadow-neonTeal hover:text-navy transition-all duration-300">
+                        알림 신청
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Viewport -->
+    <main class="flex-grow pt-32 md:pt-28 pb-12">
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-neonPink uppercase font-title font-bold tracking-widest text-xs sm:text-sm block mb-3">// WE ARE 26</span>
+                <h2 class="font-title font-black text-2xl sm:text-4xl tracking-tight text-white mb-6">
+                    글로벌 <span class="text-electricTeal">팬 존 응원 피드</span>
+                </h2>
+                <p class="text-gray-300 font-light text-xs sm:text-sm leading-relaxed">
+                    사상 최초 48개국 다국어 시그니처 슬로건 매핑 시스템! 본인의 지지 국가를 찾아 전세계 축구 팬들과 원어의 감동으로 화합해 보세요.
+                </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 md:p-8 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
+                        <h3 class="font-title font-extrabold text-lg sm:text-xl text-white">가상 실시간 응원전</h3>
+                        <div class="flex items-center space-x-1 text-electricTeal text-xs bg-electricTeal/10 px-2.5 py-1 rounded-full">
+                            <span class="relative flex h-2 w-2">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-electricTeal opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-2 w-2 bg-electricTeal"></span>
+                            </span>
+                            <span>LIVE BOARD</span>
+                        </div>
+                    </div>
+
+                    <!-- Cheer Input Box -->
+                    <div class="space-y-4 mb-6">
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="fan-name" placeholder="닉네임 입력 (예: 골게터)" class="bg-navy border border-white/10 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-neonPink transition">
+                            <select id="fan-country" onchange="autoFillCheerSlogan()" class="bg-navy border border-white/10 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-neonPink transition">
+                                <!-- Dynamic load via JS -->
+                            </select>
+                        </div>
+                        <div class="relative">
+                            <textarea id="fan-message" rows="2" placeholder="뜨거운 응원 메세지를 남겨보세요! (최대 100자)" class="w-full bg-navy border border-white/10 rounded-xl p-4 text-xs text-white focus:outline-none focus:border-neonPink transition resize-none"></textarea>
+                            <button onclick="postCheerMessage()" class="absolute bottom-3 right-3 px-4 py-2 bg-gradient-to-r from-neonPink to-pink-600 rounded-lg text-xs font-title font-bold hover:shadow-neonPink transition">
+                                응원 등록 <i class="fa-regular fa-paper-plane ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cheers Display Wall -->
+                    <div class="space-y-3 max-h-[450px] overflow-y-auto pr-2" id="cheers-wall">
+                        <!-- Dynamic messages loaded here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="custom-toast" class="fixed bottom-5 right-5 z-50 glass-card border-l-4 border-l-electricTeal p-4 rounded-xl shadow-lg transform translate-y-10 opacity-0 transition-all duration-300 max-w-sm pointer-events-none">
+        <div class="flex items-center gap-3">
+            <i id="toast-icon" class="fa-solid fa-circle-check text-electricTeal text-xl"></i>
+            <div>
+                <h4 id="toast-title" class="font-bold text-xs text-white">처리 완료</h4>
+                <p id="toast-body" class="text-[10px] text-gray-300">내용이 정상적으로 반영되었습니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Footer -->
+    <footer class="bg-navy-dark border-t border-white/5 py-8 text-center text-[11px] text-gray-500">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-center space-x-6 text-gray-400 mb-4">
+                <a href="#" class="hover:text-neonPink transition">이용약관</a>
+                <a href="#" class="hover:text-neonPink transition">개인정보처리방침</a>
+                <a href="https://www.fifa.com" target="_blank" rel="noopener" class="hover:text-neonPink transition">공식 FIFA.com 바로가기</a>
+            </div>
+            <p class="font-light">© 2026 FIFA WORLD CUP BRANDING PORTAL. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script>
+        const countryDb = {
+            "대한민국": { flagCode: "kr", name: "대한민국", code: "KOR" },
+            "멕시코": { flagCode: "mx", name: "멕시코", code: "MEX" },
+            "남아공": { flagCode: "za", name: "남아공", code: "RSA" },
+            "체코": { flagCode: "cz", name: "체코", code: "CZE" },
+            "스위스": { flagCode: "ch", name: "스위스", code: "SUI" },
+            "캐나다": { flagCode: "ca", name: "캐나다", code: "CAN" },
+            "보스니아": { flagCode: "ba", name: "보스니아", code: "BIH" },
+            "카타르": { flagCode: "qa", name: "카타르", code: "QAT" },
+            "브라질": { flagCode: "br", name: "브라질", code: "BRA" },
+            "모로코": { flagCode: "ma", name: "모로코", code: "MAR" },
+            "스코틀랜드": { flagCode: "gb-sct", name: "스코틀랜드", code: "SCO" },
+            "아이티": { flagCode: "ht", name: "아이티", code: "HAI" },
+            "미국": { flagCode: "us", name: "미국", code: "USA" },
+            "호주": { flagCode: "au", name: "호주", code: "AUS" },
+            "파라과이": { flagCode: "py", name: "파라과이", code: "PAR" },
+            "튀르키예": { flagCode: "tr", name: "튀르키예", code: "TUR" },
+            "독일": { flagCode: "de", name: "독일", code: "GER" },
+            "코트디부아르": { flagCode: "ci", name: "코트디부아르", code: "CIV" },
+            "에콰도르": { flagCode: "ec", name: "에콰도르", code: "ECU" },
+            "퀴라소": { flagCode: "cw", name: "퀴라소", code: "CUW" },
+            "네덜란드": { flagCode: "nl", name: "네덜란드", code: "NED" },
+            "일본": { flagCode: "jp", name: "일본", code: "JPN" },
+            "스웨덴": { flagCode: "se", name: "스웨덴", code: "SWE" },
+            "튀니지": { flagCode: "tn", name: "튀니지", code: "TUN" },
+            "벨기에": { flagCode: "be", name: "벨기에", code: "BEL" },
+            "이집트": { flagCode: "eg", name: "이집트", code: "EGY" },
+            "이란": { flagCode: "ir", name: "이란", code: "IRN" },
+            "뉴질랜드": { flagCode: "nz", name: "뉴질랜드", code: "NZL" },
+            "스페인": { flagCode: "es", name: "스페인", code: "ESP" },
+            "카보베르데": { flagCode: "cv", name: "카보베르데", code: "CPV" },
+            "우루과이": { flagCode: "uy", name: "우루과이", code: "URU" },
+            "사우디아라비아": { flagCode: "sa", name: "사우디아라비아", code: "KSA" },
+            "프랑스": { flagCode: "fr", name: "프랑스", code: "FRA" },
+            "노르웨이": { flagCode: "no", name: "노르웨이", code: "NOR" },
+            "세네갈": { flagCode: "sn", name: "세네갈", code: "SEN" },
+            "이라크": { flagCode: "iq", name: "이라크", code: "IRQ" },
+            "아르헨티나": { flagCode: "ar", name: "아르헨티나", code: "ARG" },
+            "오스트리아": { flagCode: "at", name: "오스트리아", code: "AUT" },
+            "알제리": { flagCode: "dz", name: "알제리", code: "ALG" },
+            "요르단": { flagCode: "jo", name: "요르단", code: "JOR" },
+            "콜롬비아": { flagCode: "co", name: "콜롬비아", code: "COL" },
+            "포르투갈": { flagCode: "pt", name: "포르투갈", code: "POR" },
+            "콩고민주공화국": { flagCode: "cd", name: "콩고민주공화국", code: "COD" },
+            "우즈베키스탄": { flagCode: "uz", name: "우즈베키스탄", code: "UZB" },
+            "잉글랜드": { flagCode: "gb-eng", name: "잉글랜드", code: "ENG" },
+            "크로아티아": { flagCode: "hr", name: "크로아티아", code: "CRO" },
+            "가나": { flagCode: "gh", name: "가나", code: "GHA" },
+            "파나마": { flagCode: "pa", name: "파나마", code: "PAN" }
+        };
+
+        const cheeringSlogans = {
+            "대한민국": "대한민국 파이팅! 끝까지 함께 달립시다! 🇰🇷",
+            "멕시코": "¡Viva México! ¡El gigante de Concacaf rugirá! 🇲🇽",
+            "남아공": "Go Bafana Bafana! Win for Africa! 🇿🇦",
+            "체코": "Češi do toho! Bojujte o vítězství! 🇨🇿",
+            "스위스": "Hopp Schwiiz! Allez la Suisse! Forza Svizzera! 🇨🇭",
+            "캐나다": "Go Canada Go! Together we stand strong! 🇨🇦",
+            "보스니아": "Igraj Bosno, ne daj se! Sretno zmajevi! 🇧🇦",
+            "카타르": "يلا يا العنابي! منصورين إن شاء الله! 🇶🇦",
+            "브라질": "¡Vamos Seleção! ¡Rumo ao hexacampeonato! 🇧🇷",
+            "모로코": "ديما مغرب! بالروح والدم نفديك يا أسود الأطلس! 🇲🇦",
+            "스코틀랜드": "No Scotland No Party! Come on the Tartan Army! 🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+            "아이티": "Allez Grenadiers! Tout pou la viktwa! 🇭🇹",
+            "미국": "Let's go USA! We believe that we will win! 🇺🇸",
+            "호주": "Go Socceroos! Aussie Aussie Aussie, Oi Oi Oi! 🇦🇺",
+            "파라과이": "¡Vamos la Albirroja! ¡Garra guaraní indomable! 🇵🇾",
+            "튀르키예": "Haydi Türkiye! Kırmızı beyaz, en büyük biziz! 🇹🇷",
+            "독일": "Auf geht's Deutschland! Kämpfen und siegen! 🇩🇪",
+            "코트디부아르": "Allez les Éléphants! Découragement n'est pas ivoirien! 🇨🇮",
+            "에콰도르": "¡Sí se puede Ecuador! ¡La Tri con fe infinita! 🇪🇨",
+            "퀴라소": "Nos ta bai p'e! Sosegá i gana Kòrsou! 🇨🇼",
+            "네덜란드": "Hup Holland Hup! Laat de Leeuw niet in z'n hempie staan! 🇳🇱",
+            "일본": "がんばれ日本！青き侍たちよ、世界の頂점へ！ 🇯🇵",
+            "스웨덴": "Heja Sverige! Tillsammans mot guld! 🇸🇪",
+            "튀니지": "يا تونس الخضراء! معاك يا لولاد! 🇹🇳",
+            "벨기에": "Tous ensemble! Allez les Diables Rouges! 🇧🇪",
+            "이집트": "يا مصريين! شجعوا الفراعنة للفوز العظيم! 🇪🇬",
+            "이란": "همراه شو عزیز! زنده باد یوزهای ایرانی! 🇮🇷",
+            "뉴질랜드": "Go All Whites! Show the kiwi power to the world! 🇳🇿",
+            "스페인": "¡Vamos España! ¡A por ellos con furia roja! 🇪🇸",
+            "카보베르데": "Força Tubarões Azuis! Cabo Verde no coração! 🇨🇻",
+            "우루과이": "¡Uruguay nomá! ¡Garra charrúa pura en la cancha! 🇺🇾",
+            "사우디아라비아": "معاك يا الأخضر! همتكم يا أبطال الوطن! 🇸🇦",
+            "프랑스": "Allez Les Bleus! Tous ensemble pour la victoire suprême! 🇫🇷",
+            "노르웨이": "Heia Norge! Alt for Norge på banen! 🇳🇴",
+            "세네갈": "Allez les Lions de la Téranga! Manko wuti ndam li! 🇸🇳",
+            "이라크": "يلا يا أسود الرافدين! منصورين بعون الله! 🇮🇶",
+            "아르헨티나": "¡Vamos Argentina! ¡Muchachos, ahora nos volvimos a ilusionar! 🇦🇷",
+            "오스트리아": "Immer wieder Österreich! Auf geht's Burschen! 🇦🇹",
+            "알제리": "وان، تو، تري، فيفا لالجيري! 🇩🇿",
+            "요르단": "يلا يا النشامى! منصورين وبيرقنا عالي! 🇯🇴",
+            "콜롬비아": "¡Vamos Tricolor! ¡Unidos por un país, arriba Colombia! 🇨🇴",
+            "포르투갈": "Força Portugal! Juntos somos mais fortes rumo à glória! 🇵🇹",
+            "콩고민주공화국": "Allez les Léopards! Fimbu na fimbu! 🇨🇩",
+            "우즈베키스탄": "Olg'a O'zbekiston! G'alaba bizniki bo'ladi! 🇺🇿",
+            "잉글랜드": "Come on England! Bring football back home! 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "크로아티아": "Igrajte za nju! Budi ponosan, Vatreni! 🇭🇷",
+            "가나": "Go Black Stars! Shine bright for Mother Africa! 🇬🇭",
+            "파나마": "¡Vamos Panamá! ¡La marea roja lista para hacer historia! 🇵🇦"
+        };
+
+        let cheersData = [
+            { name: "붉은전사", flagCode: "kr", text: "꿈은 다시 이루어진다! 조별리그 아쉬움을 털고 다음 도약으로!", time: "방금 전" },
+            { name: "SoccerUS", flagCode: "us", text: "The quarter-finals are looking absolutely incredible! I knew France would make it through. 🇺🇸", time: "2분 전" },
+            { name: "VamosMex", flagCode: "mx", text: "¡Esperaba ver el milagro de Azteca una vez más en este Mundial! 🇲🇽", time: "5분 전" }
+        ];
+
+        window.onload = function() {
+            const fanCountrySelect = document.getElementById('fan-country');
+            fanCountrySelect.innerHTML = '';
+            const sortedCountries = Object.keys(countryDb).sort();
+            sortedCountries.forEach(country => {
+                const opt = document.createElement('option');
+                opt.value = country;
+                opt.innerText = `${country} ${countryDb[country].code}`;
+                if (country === "대한민국") opt.selected = true;
+                fanCountrySelect.appendChild(opt);
+            });
+            autoFillCheerSlogan();
+            initCheerBoard();
+        };
+
+        function autoFillCheerSlogan() {
+            const selectedCountry = document.getElementById('fan-country').value;
+            const slogan = cheeringSlogans[selectedCountry] || `${selectedCountry} 파이팅!`;
+            document.getElementById('fan-message').value = slogan;
+        }
+
+        function initCheerBoard() {
+            const wall = document.getElementById('cheers-wall');
+            wall.innerHTML = '';
+            cheersData.forEach(msg => {
+                const item = document.createElement('div');
+                item.className = "p-3 bg-navy rounded-xl border border-white/5 flex items-start gap-3";
+                item.innerHTML = `
+                    <div class="flex-shrink-0 w-8 h-6 flex items-center justify-center">
+                        <img src="https://flagcdn.com/w40/${msg.flagCode}.png" class="w-full h-full object-cover rounded-sm shadow-sm" alt="Flag">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-bold text-xs text-white">${msg.name}</span>
+                            <span class="text-[10px] text-gray-500">${msg.time}</span>
+                        </div>
+                        <p class="text-xs text-gray-300 leading-relaxed">${msg.text}</p>
+                    </div>
+                `;
+                wall.appendChild(item);
+            });
+        }
+
+        function postCheerMessage() {
+            const name = document.getElementById('fan-name').value.trim();
+            const selectedCountry = document.getElementById('fan-country').value;
+            const message = document.getElementById('fan-message').value.trim();
+
+            if (!name || !message) {
+                showToast("오류", "닉네임과 응원 메시지를 모두 입력해 주세요.");
+                return;
+            }
+
+            const dbEntry = countryDb[selectedCountry];
+            const flag = dbEntry ? dbEntry.flagCode : "kr";
+
+            cheersData.unshift({
+                name: name, flagCode: flag, text: message, time: "방금 전"
+            });
+            if (cheersData.length > 10) cheersData.pop();
+
+            document.getElementById('fan-name').value = '';
+            autoFillCheerSlogan();
+            initCheerBoard();
+            showToast("등록 완료", "글로벌 응원 피드에 메시지가 정상적으로 반영되었습니다!");
+        }
+
+        function showToast(title, message) {
+            const toast = document.getElementById('custom-toast');
+            document.getElementById('toast-title').innerText = title;
+            document.getElementById('toast-body').innerText = message;
+            toast.classList.remove('translate-y-10', 'opacity-0');
+            setTimeout(() => { toast.classList.add('translate-y-10', 'opacity-0'); }, 3000);
+        }
+    </script>
+</body>
+</html>
